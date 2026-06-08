@@ -1,0 +1,6 @@
+org\example\taskmanager\repository\RepositoryTask.class
+org\example\taskmanager\model\Task.class
+org\example\taskmanager\model\BaseEntity.class
+org\example\taskmanager\TaskManagerApplication.class
+org\example\taskmanager\controller\ControllerTask.class
+org\example\taskmanager\service\ServiceTask.class
